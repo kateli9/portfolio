@@ -7,7 +7,7 @@
   --line: #b8c2ce;
   --wash: #dfe8ee;
   --section-ink: #60769a;
-  --sans: Helvetica, "Helvetica Neue", Arial, sans-serif;
+  --sans: "Nunito", Helvetica, Arial, sans-serif;
   --heading: "Archivo", Helvetica, Arial, sans-serif;
   --mono: "IBM Plex Mono", monospace;
 }
@@ -20,7 +20,7 @@ body {
   flex-direction: column;
   background: linear-gradient(150deg, var(--paper), #e7edf4 60%, #edf1f0);
   color: var(--ink);
-  font: 1.025rem/1.65 var(--sans);
+  font: 500 1.025rem/1.65 var(--sans);
 }
 .shell { width: min(72rem, 100% - clamp(2rem, 8vw, 7rem)); margin-inline: auto; }
 a { color: inherit; text-underline-offset: .22em; }
@@ -98,10 +98,8 @@ main { flex: 1; }
   border-radius: 3px;
 }
 .work-entry + .work-entry { margin-top: 1.5rem; }
-.featured-entry { grid-template-columns: minmax(0, 42fr) minmax(0, 58fr); }
 .work-visual { min-width: 0; }
-.featured-entry .work-visual { display: grid; align-items: center; justify-items: center; width: 100%; }
-.featured-entry .work-visual > div { width: 100%; }
+.entity { font-size: 1.025em; font-weight: 800; }
 .artwork { display: block; width: 100%; height: auto; margin-inline: auto; }
 .artwork-placeholder {
   display: grid;
