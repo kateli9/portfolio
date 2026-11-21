@@ -63,6 +63,7 @@ main { flex: 1; }
 .intro-copy .intro-lede { font-size: clamp(1.12rem, 2vw, 1.25rem); line-height: 1.55; }
 .intro-copy .bio + .bio { margin-top: 1.25rem; }
 .projects-intro { padding-bottom: clamp(1.5rem, 3vw, 2.5rem); }
+.intro-caption { margin-bottom: 1.25rem; }
 
 .work-section + .work-section { margin-top: clamp(3.5rem, 7vw, 6rem); }
 .section-heading {
@@ -100,6 +101,8 @@ main { flex: 1; }
 .work-entry + .work-entry { margin-top: 1.5rem; }
 .work-visual { min-width: 0; }
 .entity { font-size: 1.025em; font-weight: 800; }
+.entity-nowrap { white-space: nowrap; }
+.plain-label { font-weight: 400; }
 .artwork { display: block; width: 100%; height: auto; margin-inline: auto; }
 .artwork-placeholder {
   display: grid;
@@ -148,7 +151,7 @@ main { flex: 1; }
 .project-list li + li { margin-top: 1rem; }
 .project-credit { display: flex; flex-wrap: wrap; gap: .35rem 1rem; align-items: baseline; margin: .85rem 0 0; }
 .project-credit strong { font: italic 700 .88rem/1.6 var(--heading); }
-.project-credit span { color: var(--muted); font: .75rem/1.7 var(--mono); }
+.project-credit > span { color: var(--muted); font: 400 .75rem/1.7 var(--mono); }
 .audience-badge {
   display: grid;
   place-items: center;
