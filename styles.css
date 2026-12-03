@@ -50,20 +50,22 @@ main { flex: 1; }
 .intro { padding-block: clamp(2.75rem, 6vw, 5rem); }
 .intro-with-portrait {
   display: grid;
-  grid-template-columns: minmax(0, 1fr) minmax(0, 16rem);
-  justify-content: start;
+  grid-template-columns: minmax(0, 1.2fr) minmax(0, 1fr);
   align-items: center;
-  gap: clamp(1.5rem, 7vw, 6rem);
+  gap: clamp(2rem, 4vw, 3.5rem);
+  padding-block: clamp(3rem, 6vw, 4.5rem) clamp(2rem, 4vw, 3rem);
 }
-.intro-portrait { display: block; width: 100%; height: auto; justify-self: end; }
+.intro-portrait { display: block; width: min(100%, 23rem); height: auto; justify-self: center; }
+.intro-copy { max-width: 52ch; }
 .page-title { margin: 0; font: 800 clamp(2rem, 5vw, 3rem)/1.1 var(--heading); letter-spacing: -.04em; }
 .bio { max-width: 65ch; margin: 0; font-size: 1rem; }
 .bio + .bio { margin-top: 1.25rem; }
 .intro-copy .intro-greeting { font: 800 clamp(2.15rem, 4.5vw, 3.1rem)/1.2 var(--heading); letter-spacing: -.04em; }
-.intro-copy .intro-lede { font-size: clamp(1.12rem, 2vw, 1.25rem); line-height: 1.55; }
-.intro-copy .bio + .bio { margin-top: 1.25rem; }
+.intro-copy .intro-lede { max-width: 39ch; font-size: clamp(1.12rem, 2vw, 1.25rem); line-height: 1.55; }
+.intro-copy .bio + .bio { margin-top: 1rem; }
+.intro-copy .intro-greeting + .bio { margin-top: 1.4rem; }
 .projects-intro { padding-bottom: clamp(1.5rem, 3vw, 2.5rem); }
-.intro-caption { margin: 0 0 1.25rem; padding-left: 3.45rem; }
+.intro-caption { margin: 0 0 1.4rem; padding-left: 0; }
 
 .work-section + .work-section { margin-top: clamp(3.5rem, 7vw, 6rem); }
 .section-heading {
@@ -193,11 +195,11 @@ img.artwork { border: 2px solid #1d1d1d; }
 .contact-links svg { width: 1.15rem; height: 1.15rem; flex-shrink: 0; }
 
 @media (min-width: 60rem) {
-  html.published-page { font-size: 80%; }
+  html.published-page { font-size: 90%; }
 }
 
 @media (max-width: 44rem) {
-  .intro-with-portrait { grid-template-columns: minmax(0, 1fr) minmax(0, 11rem); gap: 1rem; }
+  .intro-with-portrait { grid-template-columns: minmax(0, 1.2fr) minmax(0, 1fr); gap: 1.5rem; }
   .work-entry { grid-template-columns: minmax(0, 1fr); gap: 1.75rem; }
   .work-visual { width: min(100%, 28rem); justify-self: center; }
   .artwork { max-height: 24rem; object-fit: contain; }
@@ -206,7 +208,7 @@ img.artwork { border: 2px solid #1d1d1d; }
 }
 @media (max-width: 34rem) {
   .intro-with-portrait { grid-template-columns: minmax(0, 1fr); }
-  .intro-portrait { width: min(100%, 10rem); margin-top: .5rem; }
+  .intro-portrait { width: min(100%, 16rem); margin-top: .5rem; }
   .project-list li { grid-template-columns: minmax(0, 1fr); gap: 1rem; }
   .audience-badge { justify-self: end; width: 8.5rem; min-height: 3rem; padding: .65rem 1rem; border-radius: 1rem; }
 }
